@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="en_US">
+<context>
+    <name>FormDialog</name>
+    <message>
+        <source>OK</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation></translation>
+    </message>
+</context>
+<context>
+    <name>MainWindow</name>
+    <message>
+        <source></source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Topics</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Operation</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Top Camera</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Right Camera</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Left Camera</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Right Hand</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Left Hand</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Joint States</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Topics Panel</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Layout</source>
+        <translation></translation>
+    </message>
+</context>
+<context>
+    <name>OpDockWidget</name>
+    <message>
+        <source>Cancel</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Start</source>
+        <translation></translation>
+    </message>
+</context>
+<context>
+    <name>PathEdit</name>
+    <message>
+        <source>Browse</source>
+        <translation></translation>
+    </message>
+</context>
+<context>
+    <name>SettingsDialog</name>
+    <message>
+        <source>Settings</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>About</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Theme</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Configuration File</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Octopus</source>
+        <translation></translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation></translation>
+    </message>
+</context>
+<context>
+    <name>TopicsDockWidget</name>
+    <message>
+        <source>Refresh</source>
+        <translation></translation>
+    </message>
+</context>
+</TS>
